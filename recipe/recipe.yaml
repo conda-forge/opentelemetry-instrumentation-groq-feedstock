@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: opentelemetry-instrumentation-groq
-  version: "0.64.1"
+  version: "0.64.2"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/opentelemetry_instrumentation_groq-${{ version }}.tar.gz
-  sha256: 1daea09e79f73d395a0097c86740caf19684577c9a0616392133535507f650a5
+  sha256: efee58eb0647857f60f571a9cf61f53bbbeb0040516958175d8b661c668e6d3a
 
 build:
   number: 0
